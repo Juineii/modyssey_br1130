@@ -11,7 +11,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 # ================== Git 推送配置 ==================
-GITHUB_REPO = "Juineii/evnne_br0902"
+GITHUB_REPO = "Juineii/modyssey_br1130"
 GITHUB_BRANCH = "main"
 PUSH_INTERVAL = 60
 # GitHub Personal Access Token 优先从环境变量 GITHUB_TOKEN 读取
@@ -20,13 +20,13 @@ PUSH_INTERVAL = 60
 # key   : API 返回的 opt_id（"000A" ~ "000G"），可以从抓包里的 "opt_id" 字段确认
 # value : 该选项对应的 CSV 文件完整路径（Windows 示例；Linux/macOS 请改成 /home/xxx/...）
 OPTION_FILE_MAP = {
-    "000A": r"D:\fansign\local-ing\modyssey_br1130\孙亨裕影通.csv",
-    "000B": r"D:\fansign\local-ing\modyssey_br1130\范哲逸影通.csv",
-    "000C": r"D:\fansign\local-ing\modyssey_br1130\李梓豪影通.csv",
-    "000D": r"D:\fansign\local-ing\modyssey_br1130\LYNNLYNN影通.csv",
-    "000E": r"D:\fansign\local-ing\modyssey_br1130\薛苏仁影通.csv",
-    "000F": r"D:\fansign\local-ing\modyssey_br1130\亦辰影通.csv",
-    "000G": r"D:\fansign\local-ing\modyssey_br1130\颜秋越影通.csv"
+    "000A": r"D:\fansign\ing\modyssey_br1130\孙亨裕影通.csv",
+    "000B": r"D:\fansign\ing\modyssey_br1130\范哲逸影通.csv",
+    "000C": r"D:\fansign\ing\modyssey_br1130\李梓豪影通.csv",
+    "000D": r"D:\fansign\ing\modyssey_br1130\LYNNLYNN影通.csv",
+    "000E": r"D:\fansign\ing\modyssey_br1130\薛苏仁影通.csv",
+    "000F": r"D:\fansign\ing\modyssey_br1130\亦辰影通.csv",
+    "000G": r"D:\fansign\ing\modyssey_br1130\颜秋越影通.csv"
 }
 
 # 没匹配到 opt_id 时，统一写到这个文件（可自定义）
