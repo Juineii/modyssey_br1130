@@ -24,7 +24,7 @@ OPTION_FILE_MAP = {
 }
 
 # 没匹配到 opt_id 时，统一写到这个文件（可自定义）
-DEFAULT_LOG_FILE = r"D:\fansign\local-ing\nouera_br0928\其他.csv"
+DEFAULT_LOG_FILE = r"D:\fansign\ing\modyssey_br1130\其他.csv"
 
 # 确保所有目录都存在
 for _f in list(OPTION_FILE_MAP.values()) + [DEFAULT_LOG_FILE]:
